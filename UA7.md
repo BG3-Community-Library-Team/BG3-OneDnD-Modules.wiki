@@ -20,7 +20,7 @@ Here are the new and revised elements in this article:
 
    Each of those classes includes multiple subclasses, two of which are entirely new:
 
-   - The Path of the World Tree in the Barbarian
+   - [The Path of the World Tree](https://github.com/BG3-Community-Library-Team/BG3-OneDnD-Modules/wiki/UA7-%E2%80%90-Class-%E2%80%90-Barbarian#path-of-the-world-tree) in the Barbarian
    - The Brawler in the Fighter.
 
 - **[Spells.](https://github.com/BG3-Community-Library-Team/BG3-OneDnD-Modules/wiki/UA7-%E2%80%90-Spells)** Revised spells are included.
