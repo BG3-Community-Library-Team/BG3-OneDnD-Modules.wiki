@@ -23,13 +23,13 @@ Here are the new and revised elements in this article:
    - The Path of the World Tree in the Barbarian
    - The Brawler in the Fighter.
 
-- **Spells.** Revised spells are included.
+- **[Spells.](https://github.com/BG3-Community-Library-Team/BG3-OneDnD-Modules/wiki/UA7-%E2%80%90-Spells)** Revised spells are included.
 
-- **Weapons.** Weapon revisions are included.
+- **[Weapons.](https://github.com/BG3-Community-Library-Team/BG3-OneDnD-Modules/wiki/UA7-%E2%80%90-Weapons)** Weapon revisions are included.
 
 The following sections were introduced in a previous article and are provided here for reference:
 
-- **Feats.** This includes a revised version of Ability Score Improvement.
+- **[Feats.](https://github.com/BG3-Community-Library-Team/BG3-OneDnD-Modules/wiki/UA7-%E2%80%90-Feats)** This includes a revised version of Ability Score Improvement.
 
 - **Rules Glossary.** The rules glossary includes the few rules that have revised definitions in the playtest. In this document, any underlined term in the body text appears in the glossary.
 
