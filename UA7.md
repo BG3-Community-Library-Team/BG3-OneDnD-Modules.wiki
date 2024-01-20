@@ -12,7 +12,7 @@ Here are the new and revised elements in this article:
 
 - **Classes.** Five classes are here: 
 
-   - Barbarian
+   - [Barbarian](https://github.com/BG3-Community-Library-Team/BG3-OneDnD-Modules/wiki/UA7-%E2%80%90-Class-%E2%80%90-Barbarian)
    - Fighter
    - Sorcerer
    - Warlock
