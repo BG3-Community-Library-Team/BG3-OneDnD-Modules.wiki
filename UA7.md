@@ -31,7 +31,7 @@ The following sections were introduced in a previous article and are provided he
 
 - **[Feats.](https://github.com/BG3-Community-Library-Team/BG3-OneDnD-Modules/wiki/UA7-%E2%80%90-Feats)** This includes a revised version of Ability Score Improvement.
 
-- **Rules Glossary.** The rules glossary includes the few rules that have revised definitions in the playtest. In this document, any underlined term in the body text appears in the glossary.
+- **[Rules Glossary.](https://github.com/BG3-Community-Library-Team/BG3-OneDnD-Modules/wiki/UA7-%E2%80%90-Rules-Glossary)** The rules glossary includes the few rules that have revised definitions in the playtest. In this document, any underlined term in the body text appears in the glossary.
 
 > ## THIS IS PLAYTEST MATERIAL
 > 
