@@ -1,4 +1,4 @@
-# RULES GLOSSARY
+# UA7 RULES GLOSSARY
 
 This glossary includes game terms that have new meaning in this playtest document, as well as terms, such as creature type, that aren’t defined in the 2014 Player’s Handbook. The terms are organized alphabetically.
 
