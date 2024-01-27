@@ -1,4 +1,4 @@
-# FIGHTER
+# UA7 FIGHTER
 
 **Primary Ability:** Strength or Dexterity
 
