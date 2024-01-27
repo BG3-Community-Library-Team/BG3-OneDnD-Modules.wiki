@@ -1,5 +1,6 @@
 
-SORCERER
+# UA7 SORCERER
+
 Primary Ability: Charisma
 Sorcerers wield innate magic that is stamped
 into their being. Some Sorcerers can’t name the
