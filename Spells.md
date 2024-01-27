@@ -1,4 +1,4 @@
-# SPELLS
+# UA7 SPELLS
 
 This section presents new or revised spells for you to playtest.
 
