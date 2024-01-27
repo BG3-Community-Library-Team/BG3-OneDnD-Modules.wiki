@@ -1,4 +1,4 @@
-# WEAPONS
+# UA7 WEAPONS
 
 This section contains playtest versions of weapons in the 2014 Player’s Handbook. Here you’ll find weapon tables, revised weapon properties, and a new type of property: Mastery properties.
 
