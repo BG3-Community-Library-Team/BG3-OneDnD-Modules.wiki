@@ -10,7 +10,7 @@ In contrast to Clerics, who are devout servants of the gods they serve, Warlocks
 
 Once a pact is made, a Warlock’s thirst for knowledge and power can’t be slaked with mere study. No one makes a pact with extraplanar patrons without intending to use the power thus gained. Rather, most Warlocks spend their days in active pursuit of greater power and deeper knowledge, which typically means some kind of adventure.
 
-> ### DESIGN NOTE: WARLOCK UPDATES
+> #### DESIGN NOTE: WARLOCK UPDATES
 > 
 > Here are the main updates in this class since its last playtest version:
 > 
@@ -102,7 +102,7 @@ As a level 1 character, you start with the following equipment, or you can forgo
 
 - 15 GP
 
-> ### MULTICLASSING AND THE WARLOCK
+> #### MULTICLASSING AND THE WARLOCK
 > 
 > If your group uses the multiclassing rules in the Player’s Handbook, here’s what you need to know if you choose Warlock as one of your classes.
 > 
@@ -204,7 +204,7 @@ When you use your Magical Cunning feature, you regain all your expended Pact Mag
 
 The following options are available to your Eldritch Invocations feature. The options are presented in alphabetical order.
 
-> DESIGN NOTE: ELDRITCH INVOCATION UPDATES
+> #### DESIGN NOTE: ELDRITCH INVOCATION UPDATES
 > 
 > Here’s a summary of the main changes to the invocation options since they appeared in “Player’s Handbook Playtest 5”:
 > 
@@ -285,7 +285,7 @@ You can see normally in Dim Light and Darkness—both magical and nonmagical— 
 
 ### ELDRITCH MIND
 
-Prerequisite: None
+_Prerequisite: None_
 
 You have Advantage on Constitution saving throws that you make to maintain Concentration on a spell.
 
@@ -469,7 +469,7 @@ A Warlock subclass is a specialization that grants you special abilities at cert
 
 Your pact draws on the power of the Feywild, the mysterious realm of the Fey. When you choose this subclass, you might make a deal with a single mighty archfey, such as the Prince of Frost; the Queen of Air and Darkness, ruler of the Gloaming Court; Titania of the Summer Court; Oberon, the Green Lord; Hyrsam, the Prince of Fools; or an ancient hag. Or you might call on a wide spectrum of Fey, forging a complex web of favors and debts. Your patron’s motivations are often inscrutable, and sometimes whimsical, and might involve a striving for greater magical power or the settling of age-old grudges.
 
-> ### DESIGN NOTE: ARCHFEY UPDATES
+> #### DESIGN NOTE: ARCHFEY UPDATES
 > 
 > Here are the main updates in this subclass since
 the 2014 Player’s Handbook:
