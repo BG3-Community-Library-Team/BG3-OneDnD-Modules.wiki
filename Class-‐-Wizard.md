@@ -1,5 +1,6 @@
+# UA7 WIZARD
 
-WIZARD
+
 Primary Ability: Intelligence
 Wizards are supreme magic-users, defined by
 their careful and exhaustive study of magic’s
