@@ -1,4 +1,4 @@
-# WARLOCK
+# UA7 WARLOCK
 
 **Primary Ability:** Charisma
 
