@@ -1,5 +1,5 @@
 
-# BARBARIAN
+# UA7 BARBARIAN
 
 **Primary Ability:** Strength
 
