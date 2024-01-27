@@ -36,6 +36,32 @@ Barbarians often serve as protectors and leaders in their communities. They char
 > - Primal Champion returns to level 20 and once again increases the scores by 4.
 > 
 
+| Level | Prof. Bonus | Class Features                          | Rages | Rage Damage | Weapon Mastery |
+| ----- | ----------- | --------------------------------------- | ----- | ----------- | -------------- |
+| 1     | +2          | Rage, Unarmored Defense, Weapon Mastery | 2     | +2          | 2              |
+| 2     | +2          | Danger Sense, Reckless Attack           | 2     | +2          | 2              |
+| 3     | +2          | Barbarian Subclass, Primal Knowledge    | 3     | +2          | 2              |
+| 4     | +2          | Ability Score Improvement               | 3     | +2          | 3              |
+| 5     | +3          | Extra Attack, Fast Movement             | 3     | +2          | 3              |
+| 6     | +3          | Subclass Feature                        | 4     | +2          | 3              |
+| 7     | +3          | Feral Instinct, Instinctive Pounce      | 4     | +2          | 3              |
+| 8     | +3          | Ability Score Improvement               | 4     | +2          | 3              |
+| 9     | +4          | Brutal Critical (1d12)                  | 4     | +3          | 3              |
+| 10    | +4          | Subclass Feature                        | 4     | +3          | 4              |
+| 11    | +4          | Relentless Rage                         | 4     | +3          | 4              |
+| 12    | +4          | Ability Score Improvement               | 5     | +3          | 4              |
+| 13    | +5          | Brutal Critical (2d12)                  | 5     | +3          | 4              |
+| 14    | +5          | Subclass Feature                        | 5     | +3          | 4              |
+| 15    | +5          | Persistent Rage                         | 5     | +3          | 4              |
+| 16    | +5          | Ability Score Improvement               | 5     | +4          | 4              |
+| 17    | +6          | Brutal Critical (3d12)                  | 6     | +4          | 4              |
+| 18    | +6          | Indomitable Might                       | 6     | +4          | 4              |
+| 19    | +6          | Ability Score Improvement               | 6     | +4          | 4              |
+| 20    | +6          | Primal Champion                         | 6     | +4          | 4              |
+
+
+
+
 ## CREATING A BARBARIAN
 
 To create a Barbarian, consult the following lists, which provide Hit Points, proficiencies, and armor training. If you’re making a level 1 character, also consult the “Starting Equipment” section, and if you’re using the multiclassing rules, see the “Multiclassing and the Barbarian” sidebar.
@@ -90,31 +116,6 @@ As a level 1 character, you start with the following equipment, or you can forgo
 ## BARBARIAN CLASS FEATURES
 
 As a Barbarian, you gain the following class features when you reach the specified levels in this class. These features are listed on the Barbarian table.
-
-### BARBARIAN
-
-| Level | Prof. Bonus | Class Features                          | Rages | Rage Damage | Weapon Mastery |
-| ----- | ----------- | --------------------------------------- | ----- | ----------- | -------------- |
-| 1     | +2          | Rage, Unarmored Defense, Weapon Mastery | 2     | +2          | 2              |
-| 2     | +2          | Danger Sense, Reckless Attack           | 2     | +2          | 2              |
-| 3     | +2          | Barbarian Subclass, Primal Knowledge    | 3     | +2          | 2              |
-| 4     | +2          | Ability Score Improvement               | 3     | +2          | 3              |
-| 5     | +3          | Extra Attack, Fast Movement             | 3     | +2          | 3              |
-| 6     | +3          | Subclass Feature                        | 4     | +2          | 3              |
-| 7     | +3          | Feral Instinct, Instinctive Pounce      | 4     | +2          | 3              |
-| 8     | +3          | Ability Score Improvement               | 4     | +2          | 3              |
-| 9     | +4          | Brutal Critical (1d12)                  | 4     | +3          | 3              |
-| 10    | +4          | Subclass Feature                        | 4     | +3          | 4              |
-| 11    | +4          | Relentless Rage                         | 4     | +3          | 4              |
-| 12    | +4          | Ability Score Improvement               | 5     | +3          | 4              |
-| 13    | +5          | Brutal Critical (2d12)                  | 5     | +3          | 4              |
-| 14    | +5          | Subclass Feature                        | 5     | +3          | 4              |
-| 15    | +5          | Persistent Rage                         | 5     | +3          | 4              |
-| 16    | +5          | Ability Score Improvement               | 5     | +4          | 4              |
-| 17    | +6          | Brutal Critical (3d12)                  | 6     | +4          | 4              |
-| 18    | +6          | Indomitable Might                       | 6     | +4          | 4              |
-| 19    | +6          | Ability Score Improvement               | 6     | +4          | 4              |
-| 20    | +6          | Primal Champion                         | 6     | +4          | 4              |
 
 ### LEVEL 1: RAGE
 
