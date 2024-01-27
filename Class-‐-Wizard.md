@@ -1,7 +1,7 @@
 # UA7 WIZARD
 
+**Primary Ability:** Intelligence
 
-Primary Ability: Intelligence
 Wizards are supreme magic-users, defined by
 their careful and exhaustive study of magic’s
 inner workings. Drawing on the subtle weave of
@@ -13,6 +13,7 @@ planes of existence, glimpses the future, or turns
 slain foes into zombies. Their mightiest spells
 change one substance into another, call meteors
 from the sky, or open portals to other worlds.
+
 Beyond the sheer power of the spells they cast,
 though, Wizards share an approach to magic that
 is scholarly and exacting. Wizards understand
@@ -25,6 +26,7 @@ and even craft entirely new spells. Renowned
 Wizards such as Bigby, Tasha, Mordenkainen,
 Yolande, and many more invented iconic spells
 now used across the multiverse.
+
 Wizards’ lives are seldom mundane. The
 closest a Wizard is likely to come to an ordinary
 life is working as a sage or lecturer in a library or
@@ -32,6 +34,7 @@ university, teaching others the secrets of the
 multiverse. Other Wizards sell their services as
 diviners, serve in military forces, or pursue lives
 of crime or domination.
+
 But the lure of knowledge and power calls
 even the most unadventurous Wizards from the
 safety of their libraries and laboratories and into
@@ -42,56 +45,65 @@ been lost to the ages, and discovering those
 secrets could unlock the path to a power greater
 than any magic available in the present age.
 
-WIZARD
-Prof. Prepared —Spells Slots per Spell Level—
-Level Bonus Class Features Cantrips Spells 1 2 3 4 5 6 7 8 9
-1 +2 Arcane Recovery, Spellcasting 3 4 2 — — — — — — — —
-2 +2 Scholar 3 5 3 — — — — — — — —
-3 +2 Wizard Subclass 3 6 4 2 — — — — — — —
-4 +2 Ability Score Improvement 4 7 4 3 — — — — — — —
-5 +3 Memorize Spell 4 9 4 3 2 — — — — — —
-6 +3 Subclass Feature 4 10 4 3 3 — — — — — —
-7 +3 — 4 11 4 3 3 1 — — — — —
-8 +3 Ability Score Improvement 4 12 4 3 3 2 — — — — —
-9 +4 — 4 14 4 3 3 3 1 — — — —
-10 +4 Subclass Feature 5 15 4 3 3 3 2 — — — —
-11 +4 — 5 16 4 3 3 3 2 1 — — —
-12 +4 Ability Score Improvement 5 16 4 3 3 3 2 1 — — —
-13 +5 — 5 17 4 3 3 3 2 1 1 — —
-14 +5 Subclass Feature 5 18 4 3 3 3 2 1 1 — —
-15 +5 — 5 19 4 3 3 3 2 1 1 1 —
-16 +5 Ability Score Improvement 5 21 4 3 3 3 2 1 1 1 —
-17 +6 — 5 22 4 3 3 3 2 1 1 1 1
-18 +6 Spell Mastery 5 23 4 3 3 3 3 1 1 1 1
-19 +6 Ability Score Improvement 5 24 4 3 3 3 3 2 1 1 1
-20 +6 Signature Spells 5 25 4 3 3 3 3 2 2 1 1
-
-DESIGN NOTE: WIZARD UPDATES
-Here are the main updates in this class since its last
-playtest version:
-• Arcane Recovery returns to level 1.
-• Spellcasting now allows you to change a cantrip
+> #### DESIGN NOTE: WIZARD UPDATES
+> 
+> Here are the main updates in this class since its last playtest version:
+> 
+> - Arcane Recovery returns to level 1.
+> 
+> - Spellcasting now allows you to change a cantrip
 whenever you finish a Long Rest, incorporating
 the functionality of the Cantrip Formulas feature
 in Tasha’s Cauldron of Everything. This feature
 also returns to using the Wizard spell list, and the
 total number of spells prepared has increased
 since the last playtest.
-• Wizard’s Spellbook is absorbed into the
+> 
+> - Wizard’s Spellbook is absorbed into the
 Spellcasting feature.
-• Scholar replaces Academic at level 2, and it
+> 
+> - Scholar replaces Academic at level 2, and it
 offers Expertise in one skill chosen from a list.
-• Memorize Spell is now a feature rather than a
+> 
+> - Memorize Spell is now a feature rather than a
 spell. It allows you to prepare a spell that you
 didn’t already have prepared.
-• Modify Spell and Create Spell are gone.
-• Spell Mastery returns to level 18. In addition, the
+> 
+> - Modify Spell and Create Spell are gone.
+> 
+> - Spell Mastery returns to level 18. In addition, the
 chosen spells must have a casting time of an
 action, you always have them prepared, and you
 can change one of them whenever you finish a
 Long Rest. Allowing at-will casting of non-action
 spells, such as Shield, was too powerful.
-• Signature Spells returns to level 20.
+> 
+> - Signature Spells returns to level 20.
+> 
+
+| Level | Prof. Bonus | Class Features                | Cantrips | Prepared Spells | 1   | 2   | 3   | 4   | 5   | 6   | 7   | 8   | 9   |
+| ----- | ----------- | ----------------------------- | -------- | --------------- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1     | +2          | Arcane Recovery, Spellcasting | 3        | 4               | 2   | —   | —   | —   | —   | —   | —   | —   | —   |
+| 2     | +2          | Scholar                       | 3        | 5               | 3   | —   | —   | —   | —   | —   | —   | —   | —   |
+| 3     | +2          | Wizard Subclass               | 3        | 6               | 4   | 2   | —   | —   | —   | —   | —   | —   | —   |
+| 4     | +2          | Ability Score Improvement     | 4        | 7               | 4   | 3   | —   | —   | —   | —   | —   | —   | —   |
+| 5     | +3          | Memorize Spell                | 4        | 9               | 4   | 3   | 2   | —   | —   | —   | —   | —   | —   |
+| 6     | +3          | Subclass Feature              | 4        | 10              | 4   | 3   | 3   | —   | —   | —   | —   | —   | —   |
+| 7     | +3          | —                             | 4        | 11              | 4   | 3   | 3   | 1   | —   | —   | —   | —   | —   |
+| 8     | +3          | Ability Score Improvement     | 4        | 12              | 4   | 3   | 3   | 2   | —   | —   | —   | —   | —   |
+| 9     | +4          | —                             | 4        | 14              | 4   | 3   | 3   | 3   | 1   | —   | —   | —   | —   |
+| 10    | +4          | Subclass Feature              | 5        | 15              | 4   | 3   | 3   | 3   | 2   | —   | —   | —   | —   |
+| 11    | +4          | —                             | 5        | 16              | 4   | 3   | 3   | 3   | 2   | 1   | —   | —   | —   |
+| 12    | +4          | Ability Score Improvement     | 5        | 16              | 4   | 3   | 3   | 3   | 2   | 1   | —   | —   | —   |
+| 13    | +5          | —                             | 5        | 17              | 4   | 3   | 3   | 3   | 2   | 1   | 1   | —   | —   |
+| 14    | +5          | Subclass Feature              | 5        | 18              | 4   | 3   | 3   | 3   | 2   | 1   | 1   | —   | —   |
+| 15    | +5          | —                             | 5        | 19              | 4   | 3   | 3   | 3   | 2   | 1   | 1   | 1   | —   |
+| 16    | +5          | Ability Score Improvement     | 5        | 21              | 4   | 3   | 3   | 3   | 2   | 1   | 1   | 1   | —   |
+| 17    | +6          | —                             | 5        | 22              | 4   | 3   | 3   | 3   | 2   | 1   | 1   | 1   | 1   |
+| 18    | +6          | Spell Mastery                 | 5        | 23              | 4   | 3   | 3   | 3   | 3   | 1   | 1   | 1   | 1   |
+| 19    | +6          | Ability Score Improvement     | 5        | 24              | 4   | 3   | 3   | 3   | 3   | 2   | 1   | 1   | 1   |
+| 20    | +6          | Signature Spells              | 5        | 25              | 4   | 3   | 3   | 3   | 3   | 2   | 2   | 1   | 1   |
+
 CREATING A WIZARD
 To create a Wizard, consult the following lists,
 which provide Hit Points, proficiencies, and
@@ -363,17 +375,17 @@ existence must be closed. Adventuring parties
 value Abjurers for the protection they provide
 their companions against a variety of hostile
 magic and other attacks.
-DESIGN NOTE: ABJURER UPDATES
+> #### DESIGN NOTE: ABJURER UPDATES
 Here are the main updates in this subclass since
 the 2014 Player’s Handbook:
-• Abjuration Savant now adds one Abjuration spell
+- Abjuration Savant now adds one Abjuration spell
 to your spellbook whenever you gain access to a
 new level of spell slots in this class. This benefit
 replaces the rarely used discount.
-• Arcane Ward now requires you to spend a spell
+- Arcane Ward now requires you to spend a spell
 slot to create it, and it allows you to expend a
 spell slot without casting a spell to restore it.
-• Spell Breaker replaces Improved Abjuration.
+- Spell Breaker replaces Improved Abjuration.
 LEVEL 3: ABJURATION SAVANT
 Choose two Abjuration spells from the Wizard
 spell list, each of which must be no higher than
@@ -428,14 +440,14 @@ veils of space, time, and consciousness so you
 can see clearly. You work to master spells of
 discernment, remote viewing, supernatural
 knowledge, and foresight.
-DESIGN NOTE: DIVINER UPDATES
+> #### DESIGN NOTE: DIVINER UPDATES
 Here are the main updates in this subclass since
 the 2014 Player’s Handbook:
-• Divination Savant now adds one Divination spell
+- Divination Savant now adds one Divination spell
 to your spellbook whenever you gain access to a
 new level of spell slots in this class. This benefit
 replaces the rarely used discount.
-• The Third Eye is now a Bonus Action rather than
+- The Third Eye is now a Bonus Action rather than
 an action, and it allows you to cast the See
 Invisibility spell instead of having to choose
 between seeing the invisible or seeing into the
@@ -482,7 +494,7 @@ Greater Comprehension. You can read any
 language.
 See Invisibility. You can cast See Invisibility
 without expending a spell slot.
-DESIGN NOTE: INVISIBLE CONDITION
+> #### DESIGN NOTE: INVISIBLE CONDITION
 The 2014 version of the Invisible condition
 contained an unintentional loophole in some
 circumstances that allowed an Invisible creature to
@@ -503,17 +515,17 @@ employment in military forces, serving as
 artillery to blast enemy armies from afar. Others
 use their spectacular power to protect the weak,
 while some seek their own gain as adventurers.
-DESIGN NOTE: EVOKER UPDATES
+> #### DESIGN NOTE: EVOKER UPDATES
 Here are the main updates in this subclass since its
 last playtest version:
-• Evocation Savant now adds one Evocation spell
+- Evocation Savant now adds one Evocation spell
 to your spellbook whenever you gain access to a
 new level of spell slots in this class. This benefit
 replaces the rarely used discount.
-• Potent Cantrip moves to level 3. This change
+- Potent Cantrip moves to level 3. This change
 gives the Evoker a feature that can be enjoyed
 regularly.
-• Sculpt Spells moves to level 6. Few spells at
+- Sculpt Spells moves to level 6. Few spells at
 lower levels benefited from it. At level 6, it can
 benefit many iconic spells.
 LEVEL 3: EVOCATION SAVANT
@@ -570,18 +582,18 @@ Gnome Wizards—are benign tricksters who use
 their spells to entertain. Others are more sinister
 masters of deception, using their illusions to
 frighten and fool others for their personal gain.
-DESIGN NOTE: ILLUSIONIST UPDATES
+> #### DESIGN NOTE: ILLUSIONIST UPDATES
 Here are the main updates in this subclass since
 the 2014 Player’s Handbook:
-• Illusion Savant now adds one Illusion spell to
+- Illusion Savant now adds one Illusion spell to
 your spellbook whenever you gain access to a
 new level of spell slots in this class. This benefit
 replaces the rarely used discount.
-• Malleable Illusions is now a Bonus Action rather
+- Malleable Illusions is now a Bonus Action rather
 than an action.
-• Illusory Self can be reused by expending a spell
+- Illusory Self can be reused by expending a spell
 slot of level 2 or higher.
-• Illusory Reality has been clarified, noting that it
+- Illusory Reality has been clarified, noting that it
 can’t deal damage or give any conditions.
 LEVEL 3: ILLUSION SAVANT
 Choose two Illusion spells from the Wizard spell
@@ -619,7 +631,9 @@ until you finish a Short Rest or Long Rest. You
 can also restore your use of it by expending a
 spell slot of level 2 or higher (no action
 required).
+
 LEVEL 14: ILLUSORY REALITY
+
 You have learned the secret of weaving shadow
 magic into your illusions to give them a semi-
 reality. When you cast an Illusion spell with a
