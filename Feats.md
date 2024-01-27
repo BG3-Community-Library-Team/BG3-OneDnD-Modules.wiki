@@ -1,4 +1,4 @@
-# FEATS
+# UA7 FEATS
 
 This section offers a collection of character feats, which are special features not tied to a single character class.
 
