@@ -3,7 +3,7 @@
 > - `*` Changed school of magic  
 
 | Level | Name                               | School       | Ritual | Arcane | Divine | Primal |
-| ----- | ---------------------------------- | ------------ | ------ | ------ | ------ | ------ |
+| :---: | ---------------------------------- | ------------ | :----: | :----: | :----: | :----: |
 | 0     | Acid Splash                        | Evocation*   | No     | ✅     |        |        |
 | 0     | Blade Ward                         | Abjuration   | No     | ✅     |        |        |
 | 0     | Chill Touch                        | Necromancy   | No     | ✅     |        |        |
